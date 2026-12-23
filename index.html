@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17110e">
+  <meta name="description" content="A festive Christmas celebration invitation hosted by Deva.">
+  <title>Deva's Christmas Celebration | 25 December 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="sparkle-layer" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="monogram" href="#home" aria-label="Deva's celebration home">D<span>✦</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#story">The evening</a>
+      <a href="#details">Details</a>
+      <a href="#rsvp">RSVP</a>
+    </nav>
+    <button class="music-toggle" id="musicToggle" aria-pressed="false" title="Toggle festive ambience">
+      <span class="music-dot"></span><span id="musicLabel">Sound off</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-ornament ornament-left" aria-hidden="true">❧</div>
+      <div class="hero-ornament ornament-right" aria-hidden="true">❧</div>
+      <div class="hero-content">
+        <p class="eyebrow reveal">A little sparkle • A lot of togetherness</p>
+        <div class="crest reveal" aria-hidden="true"><span>✦</span><i></i><span>❄</span><i></i><span>✦</span></div>
+        <p class="invitation-line reveal">With joy in our hearts,</p>
+        <h1 class="reveal">Deva's <em>Christmas</em><br>Celebration</h1>
+        <p class="hero-copy reveal">An evening of warmth, wonder, good cheer<br class="desktop"> and memories waiting to be made.</p>
+        <div class="hero-date reveal"><span>FRIDAY</span><b>25</b><span>DECEMBER</span><i>2026</i></div>
+        <a class="gold-button reveal" href="#rsvp">You're invited <span>↗</span></a>
+        <p class="scroll-note reveal"><span></span> SCROLL TO DISCOVER</p>
+      </div>
+      <div class="hero-bottom-rule"></div>
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <div class="section-kicker">01 / THE GATHERING</div>
+      <div class="intro-grid">
+        <div>
+          <p class="small-gold">The most wonderful time of the year</p>
+          <h2>Let's make this<br><em>Christmas</em> magical.</h2>
+        </div>
+        <div class="intro-copy">
+          <p>Some moments become special because of the people we share them with. This Christmas, come together for an unforgettable celebration filled with festive cheer, warm conversations, delicious treats and a little royal sparkle.</p>
+          <p class="signature">With love, <span>Deva</span></p>
+        </div>
+      </div>
+      <div class="festive-strip">
+        <span>✦ JOY</span><span>❄ WONDER</span><span>✦ TOGETHERNESS</span><span>❄ CHRISTMAS CHEER</span>
+      </div>
+    </section>
+
+    <section class="details section-pad" id="details">
+      <div class="section-kicker">02 / SAVE THE DATE</div>
+      <div class="details-heading">
+        <p class="small-gold">A date to remember</p>
+        <h2>Celebrate with us.</h2>
+      </div>
+      <div class="detail-cards">
+        <article class="detail-card">
+          <div class="detail-icon">✧</div><p class="card-label">WHEN</p>
+          <h3>Friday</h3><p>25 December 2026</p><span class="card-foot">CHRISTMAS DAY</span>
+        </article>
+        <article class="detail-card">
+          <div class="detail-icon">⌖</div><p class="card-label">WHERE</p>
+          <h3>The venue</h3><p class="placeholder">Venue details to be announced</p><span class="card-foot">LOCATION</span>
+        </article>
+        <article class="detail-card">
+          <div class="detail-icon">◷</div><p class="card-label">WHEN TO ARRIVE</p>
+          <h3>Time</h3><p class="placeholder">Time to be announced</p><span class="card-foot">GUEST ARRIVAL</span>
+        </article>
+      </div>
+      <div class="map-note"><span>✦</span> Venue and timing details will be shared soon. Keep this invitation close!</div>
+    </section>
+
+    <section class="countdown-section section-pad">
+      <div class="section-kicker">03 / THE COUNTDOWN</div>
+      <p class="small-gold">Until the celebrations begin</p>
+      <h2>Christmas is <em>calling.</em></h2>
+      <div class="countdown" aria-label="Countdown to Christmas 2026">
+        <div><b id="days">—</b><span>DAYS</span></div><i>:</i>
+        <div><b id="hours">—</b><span>HOURS</span></div><i>:</i>
+        <div><b id="minutes">—</b><span>MINUTES</span></div><i>:</i>
+        <div><b id="seconds">—</b><span>SECONDS</span></div>
+      </div>
+      <p class="countdown-caption">25.12.2026 • Save the date</p>
+    </section>
+
+    <section class="rsvp section-pad" id="rsvp">
+      <div class="section-kicker">04 / YOUR PRESENCE IS THE PRESENT</div>
+      <div class="rsvp-panel">
+        <div class="rsvp-copy">
+          <p class="small-gold">Kindly let us know</p>
+          <h2>Will you<br><em>join us?</em></h2>
+          <p>We would love to celebrate this special day with you. Please share your response below.</p>
+          <div class="rsvp-flourish">✦ ❧ ✦</div>
+        </div>
+        <form id="rsvpForm" class="rsvp-form">
+          <label for="guestName">Your name</label>
+          <input id="guestName" name="guestName" autocomplete="name" placeholder="Enter your name" required>
+          <label for="attendance">Your response</label>
+          <select id="attendance" name="attendance" required>
+            <option value="Joyfully accepting">Joyfully accepting</option>
+            <option value="Sorry, can't make it">Sorry, can't make it</option>
+          </select>
+          <label for="guestCount">Number of guests</label>
+          <select id="guestCount" name="guestCount">
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option>
+          </select>
+          <button class="gold-button submit-button" type="submit">Send my RSVP <span>↗</span></button>
+          <p class="form-hint">This opens WhatsApp with your response ready to send.</p>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-star">✦</div>
+    <p class="footer-script">The magic of Christmas is better together.</p>
+    <h2>See you on <em>Christmas Day.</em></h2>
+    <p class="footer-date">25 DECEMBER 2026 · WITH LOVE, DEVA</p>
+    <a href="#home" class="back-top">BACK TO TOP ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
